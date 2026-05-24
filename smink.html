@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <!-- Gör sidan responsiv på mobil,surfplatta och dator -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- Titel som visas på sminksidan -->
+    <title>Smink</title>
+
+    <!-- Kopplar HTML-sidan till CSS-filen -->
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Favicon som visas på sminksidan -->
+    <link rel="icon" href="favicon/favicon-16x16.png">
+
+</head>
+
+<!-- ID används för "Till toppen som ligger i footern"-knappen -->
+
+<body id="toppen">
+
+    <!--Header med logotyp och navigeringsmeny-->
+    <header>
+
+        <!-- Klickbar logotyp som navigerar tillbaka till startsidan -->
+        <a href="index.html" class="home">
+            <h1 class="home">SONÁ</h1>
+        </a>
+
+        <!-- Kort slogan för sidan -->
+        <p class="logo-text">Beauty märken för alla</p>
+
+        <!-- Navigationsmeny mellan startsidan och övriga sidor -->
+        <nav>
+            <a href="smink.html">Smink</a>
+            <a href="hudvård.html">Hudvård</a>
+            <a href="hårvård.html">Hårvård</a>
+            <a href="parfym.html">Parfym</a>
+            <a href="kontakt.html">Kontakt</a>
+        </nav>
+
+    </header>
+
+    <main>
+
+        <!--Introduktionstext för sminksidan-->
+        <section class="intro">
+
+            <p>SMINK PRODUKTER</p>
+
+            <h2>Upptäck det bästa inom beauty</h2>
+
+        </section>
+
+        <!-- Kategorier för sminksidan -->
+        <section class="categories-smink">
+
+            <!-- Kort för läppprodukter -->
+            <div class="card">
+
+                <img src="Bilder/läppar.avif" alt="smink">
+
+                <h3>Läpprodukter</h3>
+
+                <!-- Intern länk till sektion längre ner på sidan -->
+                <a href="#tips">Se produkter</a>
+
+            </div>
+
+            <!-- Kort för basprodukter -->
+            <div class="card">
+
+                <img src="Bilder/bas.avif" alt="foundation">
+
+                <h3>Basprodukter</h3>
+
+                <a href="#tips">Se produkter</a>
+
+            </div>
+
+            <!-- Kort för ögonmakeup -->
+            <div class="card">
+
+                <img src="Bilder/mascara1.webp" alt="mascara">
+
+                <h3>Ögonmakeup</h3>
+
+                <a href="#tips">Se produkter</a>
+
+            </div>
+
+        </section>
+
+        <!-- Banner för att visa en specifik produkt -->
+        <section class="banner">
+
+            <!-- Produktbild -->
+            <img src="Bilder/läppglans3.jpg" alt="fentybeauty_läppglans">
+
+            <div>
+
+                <!-- Produktnamn -->
+                <h2>Fenty Beauty Läppglans</h2>
+
+                <!-- Produktbeskrivning -->
+                <p id="description">Läppglans som ger vackert glans och återfuktar hela dagen.
+                    <br> En perfekt kombination av färg och vård för dina läppar
+
+                </p>
+
+                <!-- Knapp/länk till köp -->
+                <a href="#tips">Lägg till i varukorgen</a>
+
+            </div>
+
+        </section>
+
+        <!-- Extra sektion för ytterligare produkter -->
+        <section class="extra-section">
+
+            <!-- Produktkort för foundation -->
+            <div class="extra-card">
+
+                <img src="bilder/armani.jpg" alt="foundation_armani">
+                <div>
+
+                    <h2>Giorgio Armani Foundation</h2>
+
+                    <p>Ger en naturlig täckning och förbättrar hudens utseende</p>
+
+                    <a href="#tips">Lägg till i varukorgen</a>
+                </div>
+
+            </div>
+
+            <!-- Produktkort för mascara -->
+            <div class="extra-card">
+
+                <img src="bilder/mascara2.jpg" alt="Mascara_produkter">
+
+                <div>
+
+                    <!-- Produktnamn -->
+                    <h2>XIU Mascara</h2>
+
+                    <!-- Produktbeskrivning -->
+                    <p>Mascara som ger längre och tjockare ögonfransar</p>
+                    <!-- Knapp/länk till köp -->
+                    <a href="#tips">Lägg till i varukorgen</a>
+
+                </div>
+            </div>
+
+        </section>
+
+    </main>
+
+    <!--Footer med information och nyhetsbrev-->
+    <footer id="kontakt">
+
+        <!-- Information om företaget -->
+        <div class="footer-box">
+
+            <h2>SONÁ</h2>
+
+            <p>Din destination för skönhet, välmående och inspiration</p>
+
+        </div>
+
+        <!-- Kundservice -->
+        <div class="footer-box">
+
+            <h3>Kundservice</h3>
+
+            <p>Vanliga frågor</p>
+
+            <p>Frakt & leverans</p>
+
+            <p>Returer</p>
+
+        </div>
+
+        <!-- Enkel prenumerationsruta -->
+        <div class="footer-box">
+
+            <h3>Nyhetsbrev</h3>
+
+            <!-- Fält för användarens mejl -->
+            <input type="email" placeholder="Din e-postadress">
+
+            <!-- Knapp för att prenumerera -->
+            <button>Prenumerera</button>
+
+        </div>
+
+        <!-- Länk som scrollar tillbaka till toppen av sidan -->
+        <a class="top-button" href="#toppen">TILL TOPPEN</a>
+
+    </footer>
+
+</body>
+
+</html>

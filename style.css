@@ -1,0 +1,385 @@
+/* Gör att padding och border räknas in i elementets totala bredd och höjd */
+* {
+    box-sizing: border-box;
+}
+
+/* Gör scrollningen mjuk vid interna länkar */
+html {
+    scroll-behavior: smooth;
+}
+
+/* Grundinställningar för hela webbsidan */
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #fff7f8;
+    color: #333;
+}
+
+/* Styling för header */
+header {
+    background: linear-gradient(#f1b2c3, #e89cb4);
+    color: white;
+    text-align: center;
+    padding: 45px 20px 35px;
+}
+
+/* Styling för hemlänken */
+.home {
+    cursor: pointer;
+    text-decoration: none;
+    color: white;
+}
+
+/* Styling för länkar */
+a {
+    text-decoration: none;
+}
+
+/* Styling för SONÁ-länken */
+.sona {
+    text-decoration: none;
+}
+
+/* Styling för huvudrubrik i header */
+header h1 {
+    margin: 0;
+    font-family: Georgia, serif;
+    font-size: 80px;
+    font-weight: normal;
+}
+
+/* Styling för logotext */
+.logo-text {
+    letter-spacing: 8px;
+    font-size: 16px;
+    margin: 5px 0 25px;
+}
+
+/* Styling för navigationsmeny */
+nav {
+    display: flex;
+    justify-content: center;
+    gap: 35px;
+    flex-wrap: wrap;
+}
+
+/* Styling för navigationslänkar */
+nav a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+/* Styling för navigationslänkar vid hover */
+nav a:hover {
+    text-decoration: underline;
+}
+
+/* Styling för huvudinnehåll */
+main {
+    width: 95%;
+    margin: auto;
+}
+
+/* Styling för intro-sektion */
+.intro {
+    text-align: center;
+    padding: 25px 0 35px;
+}
+
+/* Styling för intro-text */
+.intro p {
+    color: #d87491;
+    font-weight: bold;
+    letter-spacing: 2px;
+}
+
+/* Styling för intro-rubrik */
+.intro h2 {
+    font-family: Georgia, serif;
+    font-size: 38px;
+    font-weight: normal;
+}
+
+/* Styling för kategorier */
+.categories {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+    margin-bottom: 60px;
+}
+
+/* Styling för sminkkategorier */
+.categories-smink {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(300px, 1fr));
+    gap: 20px;
+    margin-bottom: 60px;
+}
+
+/* Styling för läppglans-bild */
+.läppglans {
+    width: 100%;
+    height: 365px;
+    object-fit: cover;
+}
+
+/* Produktkort */
+.card {
+    background-color: white;
+    border-radius: 14px;
+    text-align: center;
+    overflow: hidden;
+    box-shadow: 0 5px 18px rgba(0, 0, 0, 0.10);
+    transition: 0.3s;
+}
+
+/* Styling för produktkort vid hover */
+.card:hover {
+    transform: translateY(-6px);
+}
+
+/* Styling för produktbild */
+.card img {
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+}
+
+/* Styling för produktrubrik */
+.card h3 {
+    font-size: 24px;
+    margin: 25px 0 10px;
+}
+
+/* Styling för produktlänkar */
+.card a {
+    display: inline-block;
+    margin-bottom: 28px;
+    color: #d87491;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+/* Styling för tips-knapp */
+.tips-button {
+    background-color: #d87491;
+    color: white;
+    border: none;
+    padding: 14px 22px;
+    border-radius: 8px;
+    font-size: 16px;
+    cursor: pointer;
+    margin-bottom: 20px;
+
+    display: block;
+    margin: 30px auto;
+}
+
+/* Styling för banner-sektion */
+.banner {
+    display: grid;
+    grid-template-columns: 3fr 7fr;
+    background-color: #f7c8d2;
+    border-radius: 14px;
+    overflow: hidden;
+    margin-bottom: 35px;
+    box-shadow: 0 5px 18px rgba(0, 0, 0, 0.10);
+}
+
+/* Styling för banner-bild */
+.banner img {
+    width: 100%;
+    height: 350px;
+    object-fit: cover;
+}
+
+/* Styling för banner-text */
+.banner div {
+    padding: 60px;
+}
+
+/* Styling för banner-rubrik */
+.banner h2 {
+    font-family: Georgia, serif;
+    font-size: 36px;
+}
+
+/* Styling för banner-länkar och extra-kort-länkar */
+.banner a,
+.extra-card a {
+    display: inline-block;
+    background-color: #d87491;
+    color: white;
+    padding: 14px 25px;
+    border-radius: 8px;
+    text-decoration: none;
+    font-weight: bold;
+    margin-top: 15px;
+}
+
+/* Styling för extra-sektion */
+.extra-section {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 25px;
+    margin-bottom: 70px;
+}
+
+/* Styling för extra-kort */
+.extra-card {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    background-color: #f8d7dd;
+    border-radius: 14px;
+    overflow: hidden;
+    box-shadow: 0 5px 18px rgba(0, 0, 0, 0.10);
+}
+
+/* Styling för extra-kort-bild */
+.extra-card img {
+    width: 100%;
+    height: 335px;
+    object-fit: cover;
+}
+
+/* Styling för extra-kort-text */
+.extra-card div {
+    padding: 35px;
+}
+
+/* Styling för extra-kort-rubrik */
+.extra-card h2 {
+    font-family: Georgia, serif;
+    font-size: 30px;
+}
+
+/* Styling för footer */
+footer {
+    background: linear-gradient(#f1b2c3, #e89cb4);
+    color: white;
+    padding: 50px 8%;
+    display: grid;
+    grid-template-columns: 2fr 1fr 2fr;
+    gap: 40px;
+    position: relative;
+    text-align: center;
+}
+
+/* Styling för footer-rubrik */
+footer h2 {
+    font-family: Georgia, serif;
+    font-size: 40px;
+    margin: 0;
+}
+
+/* Styling för footer-input */
+footer input {
+    width: 100%;
+    padding: 15px;
+    border: none;
+    border-radius: 7px;
+    margin-bottom: 12px;
+}
+
+/* Styling för footer-knapp */
+footer button {
+    width: 100%;
+    padding: 15px;
+    border: none;
+    border-radius: 7px;
+    background-color: #f3b4c2;
+    color: white;
+    font-weight: bold;
+}
+
+/* Styling för top-knapp */
+.top-button {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+    font-family: 'Times New Roman', Times, serif;
+    position: static;
+}
+
+/* Responsiv design för surfplatta */
+@media (max-width: 900px) {
+    .categories-smink {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+/* Responsiv design för mobilskärm */
+@media (max-width: 500px) {
+    .categories {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .banner,
+    .extra-section,
+    .extra-card {
+        grid-template-columns: 1fr;
+    }
+
+    header h1 {
+        font-size: 55px;
+    }
+}
+
+/* Styling för kontaktsektion */
+.contact-section {
+    max-width: 600px;
+    margin: 40px auto;
+    padding: 28px;
+}
+
+/* Styling för kontaktformulär */
+.contact-form {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+/* Styling för kontaktformulär-etiketter */
+.contact-form label {
+    font-weight: bold;
+}
+
+/* Styling för kontaktformulär-input och textarea */
+.contact-form input,
+.contact-form textarea {
+    padding: 12px;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    font-family: inherit;
+    font-size: 16px;
+}
+
+/* ID-selektor som används för "Till toppen" knappen */
+#toppen {
+    scroll-margin-top: 20px;
+}
+
+/* Styling för kontaktformulär-knapp */
+.contact-form button {
+    padding: 12px;
+    border: none;
+    border-radius: 8px;
+    background-color: lightpink;
+    color: black;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+/* Styling för footer-text och footer-länkar */
+footer p,
+footer a {
+    text-align: center;
+}
+
+/* Styling för footer-länkar */
+footer a {
+    display: block;
+    margin-top: 15px;
+}

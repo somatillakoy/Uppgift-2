@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <!-- Gör sidan responsiv på mobil, surfplatta och dator -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- Titel som visas på startsidan -->
+    <title>SONÁ</title>
+
+    <!-- Länkar till CSS-fil och favicon -->
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Favicon som visas på startsidan -->
+    <link rel="icon" href="favicon/favicon-16x16.png">
+
+</head>
+
+<!-- ID används för "Till toppen som ligger i footern"-knappen -->
+
+<body id="toppen">
+
+    <!--Header med navigationsmeny och logotyp -->
+    <header>
+
+        <!-- Klickbar logotyp som navigerar tillbaka till startsidan -->
+        <a href="index.html">
+
+            <!-- Företagsnamn -->
+            <h1 class="home">SONÁ</h1>
+        </a>
+
+        <!-- Kort slogan för sidan -->
+        <p class="logo-text">Beauty märken för alla</p>
+
+        <!-- Navigationsmeny mellan startsidan och övriga sidor -->
+        <nav>
+            <a href="smink.html">Smink</a>
+            <a href="hudvård.html">Hudvård</a>
+            <a href="hårvård.html">Hårvård</a>
+            <a href="parfym.html">Parfym</a>
+            <a href="kontakt.html">Kontakt</a>
+        </nav>
+    </header>
+
+    <main>
+        <!-- En knapp som visar Javascript-funktionen -->
+        <button class="tips-button" onclick="visaTips()">
+            Dagens beautytips
+        </button>
+
+        <!-- Introduktionstext för startsidan -->
+        <section class="intro">
+
+            <!-- KATEGORIER -->
+            <p>KATEGORIER</p>
+
+            <!-- Titel för startsidan -->
+            <h2>Upptäck det bästa inom beauty, hudvård och hårvård</h2>
+        </section>
+
+        <!-- Kategorier för startsidan -->
+        <section class="categories">
+
+            <!-- Kort för sminkkategorin -->
+            <div class="card">
+
+                <!-- Bild för sminkkategorin -->
+                <img src="Bilder/sminkf.avif" alt="Smink">
+
+                <!-- Titel för sminkkategorin -->
+                <h3>Smink</h3>
+
+                <!-- Länk till sminkprodukter -->
+                <a href="smink.html">Se produkter</a>
+            </div>
+
+            <!-- Kort för hudvårdkategorin -->
+            <div class="card">
+
+                <!-- Bild för hudvårdkategorin -->
+                <img src="Bilder/hud1.avif" alt="Hudvård">
+
+                <!-- Titel för hudvårdkategorin -->
+                <h3>Hudvård</h3>
+
+                <!-- Länk till hudvårdprodukter -->
+                <a href="hudvård.html">Se produkter</a>
+            </div>
+
+            <!-- Kort för hårvårdkategorin -->
+            <div class="card">
+
+                <!-- Bild för hårvårdkategorin -->
+                <img src="bilder/hårvård1.jpg" alt="Hårvård">
+
+                <!-- Titel för hårvårdkategorin -->
+                <h3>Hårvård</h3>
+
+                <!-- Länk till hårvårdprodukter -->
+                <a href="hårvård.html">Se produkter</a>
+            </div>
+
+            <!-- Kort för parfymkategorin -->
+            <div class="card">
+
+                <!-- Bild för parfymkategorin -->
+                <img src="bilder/parfymfram.jpg" alt="Parfym">
+
+                <!-- Titel för parfymkategorin -->
+                <h3>Parfymer</h3>
+
+                <!-- Länk till parfymprodukter -->
+                <a href="parfym.html">Se produkter</a>
+            </div>
+
+        </section>
+
+        <!-- Bannersektion med större marknadsföringsyta -->
+        <section class="banner">
+
+            <!-- Bild kopplad till startsidans tema -->
+            <img src="bilder/skönhet.jpg" alt="Skönhet">
+
+            <div>
+
+                <!-- Titel för bannersektionen -->
+                <h2>Din skönhet, din stil</h2>
+
+                <!-- Beskrivning för bannersektionen -->
+                <p>Noggrant utvalda produkter för att framhäva din naturliga skönhet varje dag
+                </p>
+
+                <!-- Länk till parfymsidan -->
+                <a href="parfym.html">Upptäck mer</a>
+            </div>
+
+        </section>
+
+        <!-- extra informationssektion med inspiration -->
+        <section class="extra-section">
+
+            <!-- Kort om hudvård -->
+            <div class="extra-card">
+
+                <!-- Bild för hudvårdkortet -->
+                <img src="bilder/hudvård.avif" alt="Hudvård">
+
+                <div>
+                    <!-- Titel för hudvårdkortet -->
+                    <h2>Hudvård för alla hudtyper</h2>
+
+                    <!-- Beskrivning för hudvårdkortet -->
+                    <p>Ge din hud den kärlek den förtjänar med våra favoriter</p>
+
+                    <!-- Länk till hudvårdssidan -->
+                    <a href="hudvård.html">Shoppa hudvård</a>
+                </div>
+
+            </div>
+
+            <!-- Kort med extern länk till Youtube video -->
+            <div class="extra-card">
+
+                <!-- Bild för youtube-kortet -->
+                <img src="bilder/makeup tutorial.avif" alt="Beauty looks">
+
+                <div>
+
+                    <!-- Titel för youtube-kortet -->
+                    <h2>Skapa din perfekta look</h2>
+                    <!-- Beskrivning för youtube-kortet -->
+                    <p>Inspiration, tips och produkter för alla tillfällen
+                        <br> Klicka på länken nedan för att utforska looks och hitta din favorita beautylook!
+                    </p>
+
+                    <!-- Extern länk som öppnas i ny flik till youtube -->
+                    <a href="https://www.youtube.com/watch?v=JPUbSvsxjsY" target="_blank">Utforska looks
+                    </a>
+
+                </div>
+
+            </div>
+
+        </section>
+
+    </main>
+
+    <!--Footer med information och nyhetsbrev-->
+    <footer id="kontakt">
+
+        <!-- Informationstext om företaget -->
+        <div class="footer-box">
+
+            <!-- Titel för footersektionen -->
+            <h2>SONÁ</h2>
+
+            <!-- Beskrivning för footersektionen -->
+            <p>Din destination för skönhet, välmående och inspiration</p>
+        </div>
+
+        <!-- Informationstext om kundservice -->
+        <div class="footer-box">
+            <h3>Kundservice</h3>
+            <p>Vanliga frågor</p>
+            <p>Frakt & leverans</p>
+            <p>Returer</p>
+        </div>
+
+        <!-- En prenumerationsruta -->
+        <div class="footer-box">
+
+            <!-- Titel för prenumerationsrutan -->
+            <h3>Nyhetsbrev</h3>
+
+            <!-- Email textfält -->
+            <input type="email" placeholder="Din e-postadress">
+
+            <!-- Knapp för prenumeration -->
+            <button>Prenumerera</button>
+
+        </div>
+
+        <!-- En länk som scrollar tillbaka till toppen av sidan -->
+        <a class="top-button" href="#toppen">TILL TOPPEN</a>
+
+    </footer>
+
+    <!-- JavaScript funktion som visar ett skönhetstips när användaren klickar på knappen-->
+    <script>
+
+        // En funktion som aktiveras när användaren klickar på knappen "Dagens beautytips"
+        function visaTips() {
+
+            // En popupruta på startsidan som visar dagens beautytips i text
+            alert("Tips: Gköm inte att återfukta huden och lägg på SPF 30 dagligen. Då skyddas du från solens skador och håller dig ung och fräsch! :)");
+
+        }
+        // Javascript funktionen slutar här
+    </script>
+
+</body>
+
+</html>

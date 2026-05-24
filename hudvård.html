@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+     <meta charset="UTF-8">
+
+     <!-- Gör sidan responsiv på mobil,surfplatta och dator -->
+     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+     <!-- Titel som visas på hudvårdssidan -->
+     <title>Hudvård</title>
+
+     <!-- Kopplar HTML-sidan till CSS-filen -->
+     <link rel="stylesheet" href="style.css">
+
+     <!-- Favicon som visas på hudvårdssidan -->
+     <link rel="icon" href="favicon/favicon-16x16.png">
+</head>
+
+<!-- ID används för "Till toppen som ligger i footern"-knappen -->
+
+<body id="toppen">
+
+     <!--Header med logotyp och navigationsmeny-->
+     <header>
+
+          <!-- Klickbar logotyp som navigerar tillbaka till startsidan -->
+          <a href="index.html" class="home">
+               <h1 class="home">SONÁ</h1>
+          </a>
+
+          <!-- Kort slogan för sidan -->
+          <p class="logo-text">Beauty märken för alla</p>
+
+          <!-- Navigationsmeny för hudvårdssidan och övriga sidor -->
+          <nav>
+               <a href="smink.html">Smink</a>
+               <a href="hudvård.html">Hudvård</a>
+               <a href="hårvård.html">Hårvård</a>
+               <a href="parfym.html">Parfym</a>
+               <a href="kontakt.html">Kontakt</a>
+          </nav>
+
+     </header>
+
+     <main>
+
+          <!--Introduktion till hudvårdssidan-->
+          <section class="intro">
+
+               <p>HUDVÅRDS PRODUKTER</p>
+
+               <h2>Upptäck det bästa inom hudvård</h2>
+
+          </section>
+
+          <!-- Kategorier för hudvårdssidan -->
+          <section class="categories-smink">
+
+               <!-- Kort för rengöringsprodukter -->
+               <div class="card">
+
+                    <img src="bilder/rengöring5.jpg" alt="rengöring">
+
+                    <h3>Rengöringar</h3>
+
+                    <!-- Intern länk till produkttips -->
+                    <a href="#tips">Se produkter</a>
+
+               </div>
+
+               <!-- Kort för ansiktskrämer -->
+               <div class="card">
+
+                    <img src="Bilder/hudvård5.jpg" alt="ansiktskräm">
+
+                    <h3>Ansiktskrämer</h3>
+
+                    <a href="#tips">Se produkter</a>
+
+               </div>
+
+               <!-- Kort för serumprodukter -->
+               <div class="card">
+
+                    <img src="Bilder/serum3.jpg" alt="serum">
+
+                    <h3>Serum</h3>
+
+                    <a href="#tips">Se produkter</a>
+               </div>
+
+          </section>
+
+          <!-- Bannersektion för utvald produkt -->
+          <section class="banner">
+
+               <!-- Produktbild -->
+               <img src="bilder/rengöring2.jpg" alt="ansiktsrengöring">
+
+               <div>
+
+                    <!-- Produktnamn -->
+                    <h2>Ela De Pure Ansiktsrengöring</h2>
+
+                    <!-- Produktbeskrivning -->
+                    <p id="description">Ansiktsrengöring som ger djup vård och återfuktar hela dagen
+                         <br> En perfekt kombination av rengöring och vård för din hud
+
+                    </p>
+
+                    <!-- Knapp/länk till köp -->
+                    <a href="#tips">Lägg till i varukorgen</a>
+
+               </div>
+
+          </section>
+
+          <!-- Extra sektion för ytterligare produkter -->
+          <section class="extra-section">
+
+               <!-- Produktkort för ansiktskrämer -->
+               <div class="extra-card">
+
+                    <img src="Bilder/hudvård.avif" alt="ansiktskräm">
+
+                    <div>
+
+                         <h2>Lernberger Stafsing ansiktskräm</h2>
+
+                         <p>Ansiktskräm som ger djup vård och återfuktar hela dagen</p>
+
+                         <a href="#tips">Lägg till i varukorgen</a>
+
+                    </div>
+
+               </div>
+
+               <!-- Produktkort för serumprodukter-->
+               <div class="extra-card">
+
+                    <img src="bilder/serum2.jpg" alt="Serum_produkter">
+
+                    <div>
+                         <!-- Produktnamn -->
+                         <h2>Insta Natural Serum</h2>
+
+                         <!-- Produktbeskrivning -->
+                         <p>Serum som ger djup vård och återfuktar hela dagen</p>
+
+                         <a href="#tips">Lägg till i varukorgen</a>
+
+                    </div>
+
+               </div>
+
+          </section>
+     </main>
+
+     <!--Footer med information och nyhetsbrev-->
+     <footer id="kontakt">
+
+          <!-- Information om företaget -->
+          <div class="footer-box">
+
+               <h2>SONÁ</h2>
+
+               <p>Din destination för skönhet, välmående och inspiration</p>
+
+          </div>
+
+          <!-- Information om kundservice -->
+          <div class="footer-box">
+
+               <h3>Kundservice</h3>
+
+               <p>Vanliga frågor</p>
+
+               <p>Frakt & leverans</p>
+
+               <p>Returer</p>
+
+          </div>
+
+          <!-- Enkel prenumerationsruta -->
+          <div class="footer-box">
+
+               <h3>Nyhetsbrev</h3>
+
+               <!-- Fält för användarens email -->
+               <input type="email" placeholder="Din e-postadress">
+
+               <!-- Knapp för att prenumerera -->
+               <button>Prenumerera</button>
+
+          </div>
+
+          <!-- Knapp för att scrolla tillbaka till toppen av sidan -->
+          <a class="top-button" href="#toppen">TILL TOPPEN</a>
+
+     </footer>
+
+</body>
+
+</html>

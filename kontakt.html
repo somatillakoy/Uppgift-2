@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+
+    <!-- Gör sidan responsiv för mobil, surfplatta och dator -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- Titel för sidan -->
+    <title>Kontakt</title>
+
+    <!-- Länkar till CSS-fil och favicon -->
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" href="favicon/favicon-16x16.png">
+</head>
+
+<!-- ID används för att scrolla till toppen av sidan -->
+
+<body id="toppen">
+
+    <!--Header med logotyp och navigationsmeny -->
+    <header>
+
+        <!-- Logotyp -->
+        <a href="index.html" class="home">
+        </a>
+
+        <!-- Namn på företaget -->
+        <a href="index.html">
+
+            <!-- Titel för logotypen -->
+            <h1 class="home">SONÁ</h1>
+        </a>
+
+        <!-- Logotypens text -->
+        <p class="logo-text">Beauty märken för alla</p>
+
+        <!-- Navigationsmeny för kontaktsidan och övriga sidor -->
+        <nav>
+            <a href="smink.html">Smink</a>
+            <a href="hudvård.html">Hudvård</a>
+            <a href="hårvård.html">Hårvård</a>
+            <a href="parfym.html">Parfym</a>
+            <a href="kontakt.html">Kontakt</a>
+        </nav>
+
+    </header>
+
+    <main>
+
+        <!--Introduktion till kontaktsidan-->
+        <section class="intro">
+
+            <!-- Titel för kontaktsidan -->
+            <p>KONTAKTA OSS</p>
+
+            <!-- Under titel -->
+            <h2>Har du frågor?
+                <br>Skriv gärna till oss!
+            </h2>
+        </section>
+
+        <!-- Kontaktformulär -->
+        <section class="contact-section">
+            <form class="contact-form" action="bekraftelse.html" method="post">
+
+                <!-- Namn -->
+                <label for="name">Namn</label>
+
+                <!-- Inputfält för namn -->
+                <input type="text" id="name" name="name" placeholder="Skriv ditt namn" required>
+
+                <!-- E-mail -->
+                <label for="email">E-mail</label>
+
+                <!-- Inputfält för e-post -->
+                <input type="email" id="email" name="email" placeholder="Skriv din e-postadress" required>
+
+                <!-- Ämne -->
+                <label for="subject">Ämne</label>
+
+                <!-- Inputfält för ämne -->
+                <input type="text" id="subject" name="subject" placeholder="Vad gäller ärendet?" required>
+
+                <!-- Meddelande -->
+                <label for="message">Meddelande</label>
+
+                <!-- Textarea för meddelande -->
+                <textarea id="message" name="message" rows="6" placeholder="Skriv ditt meddelande här"
+                    required></textarea>
+
+                <!-- Skicka-knapp -->
+                <button type="submit">Skicka</button>
+
+            </form>
+
+        </section>
+
+    </main>
+
+    <!--Footer med kontaktinformation-->
+    <footer id="kontakt">
+
+        <!-- Kontaktinformation -->
+        <h3>Kontakta oss</h3>
+
+        <!-- E-mail -->
+        <a href="mailto:info@soná.se">info@soná.se</a>
+
+        <!-- Länk till toppen av sidan -->
+        <a class="top-button" href="#toppen">TILL TOPPEN</a>
+    </footer>
+
+</body>
+
+</html>

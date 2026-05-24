@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+
+    <!-- Gör sidan responsiv för mobil, surfplatta och dator -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- Titel för parfymsidan -->
+    <title>Parfym</title>
+
+    <!-- Kopplar HTML-sidan till extern CSS-fil -->
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Favicon som visas i parfymsidan -->
+    <link rel="icon" href="favicon/favicon-16x16.png">
+
+</head>
+
+<!-- ID används för "Till toppen som ligger i footern"-knappen -->
+
+<body id="toppen">
+
+    <!--Header med logotyp och navigationsmeny-->
+    <header>
+
+        <!-- Klickbar logotyp som leder tillbaka till startsidan -->
+        <a href="index.html" class="home">
+            <h1 class="home">SONÁ</h1>
+        </a>
+
+        <!-- Slogantext -->
+        <p class="logo-text">Beauty märken för alla</p>
+
+        <!-- Navigationsmeny för parfymsidan och övriga sidor -->
+        <nav>
+            <a href="smink.html">Smink</a>
+            <a href="hudvård.html">Hudvård</a>
+            <a href="hårvård.html">Hårvård</a>
+            <a href="parfym.html">Parfym</a>
+            <a href="kontakt.html">Kontakt</a>
+        </nav>
+
+    </header>
+
+    <main>
+        <!--Introduktion till parfym-sidan-->
+        <section class="intro">
+
+            <p>Parfymer</p>
+
+            <h2>Upptäck det bästa inom parfymer</h2>
+
+        </section>
+
+        <!-- Produktkategorier för parfymer -->
+        <section class="categories-smink">
+
+            <!-- Kort för damparfymer -->
+            <div class="card">
+
+                <!-- Bild för damparfymer -->
+                <img src="Bilder/damparfym1.avif" alt="damparfym">
+
+                <!-- Titel för damparfymer -->
+                <h3>Dam parfymer</h3>
+
+                <!-- Länk till produkter -->
+                <a href="#tips">Se produkter</a>
+
+            </div>
+
+            <!-- Kort för herrparfymer -->
+            <div class="card">
+
+                <!-- Bild för herrparfymer -->
+                <img src="Bilder/herr2.jpg" alt="parfymherr">
+
+                <!-- Titel för herrparfymer -->
+                <h3>Herr parfymer</h3>
+
+                <!-- Länk till produkter -->
+                <a href="#tips">Se produkter</a>
+
+            </div>
+
+            <!-- Kort för unisex-parfymer -->
+            <div class="card">
+
+                <!-- Bild för unisex-parfymer -->
+                <img src="Bilder/unisex.jpg" alt="unisex">
+
+                <!-- Titel för unisex-parfymer -->
+                <h3>Unisex</h3>
+
+                <!-- Länk till produkter -->
+                <a href="#tips">Se produkter</a>
+            </div>
+
+        </section>
+
+        <!-- Bannersektion för utvald parfymprodukt -->
+        <section class="banner">
+
+            <!-- Bild för utvald parfymprodukt -->
+            <img src="Bilder/armani (2).jpg" alt="armani parfym">
+
+            <div>
+
+                <!-- Titel för utvald parfymprodukt -->
+                <h2>Sun di Gioia by Armani</h2>
+
+                <!-- Beskrivning av utvald parfymprodukt -->
+                <p id="description"> Sun di Gioia är en varm, feminin doft som förmedlar känslan av sommaren
+                </p>
+
+                <!-- Länk till produkten -->
+                <a href="#tips">Lägg till i varukorgen</a>
+
+            </div>
+
+        </section>
+
+        <!-- Extra produktsektion -->
+        <section class="extra-section">
+
+            <!-- Kort för deals och fynd -->
+            <div class="extra-card">
+                <!-- Bild för deals och fynd -->
+                <img src="Bilder/rea2.jpg" alt="rea">
+
+                <div>
+                    <!-- Titel för deals och fynd -->
+                    <h2>Deals & fynd</h2>
+
+                    <!-- Beskrivning -->
+                    <p>Här finns massor av tidsbegränsade erbjudanden</p>
+                    <a href="#tips">Se här </a>
+
+                </div>
+
+            </div>
+
+            <!-- Kort för nyheter -->
+            <div class="extra-card">
+
+                <!-- Bild för nyheter -->
+                <img src="Bilder/nyheter.avif" alt="Nyheter">
+
+                <div>
+
+                    <!-- Titel för nyheter -->
+                    <h2>Nyheter</h2>
+
+                    <!-- Beskrivning -->
+                    <p>Letar du efter det senaste inom doft?</p>
+                    <br> Då är du på rätt plats.
+
+                    <!-- Länk till nyheter -->
+                    <a href="#tips">Se här</a>
+
+                </div>
+
+            </div>
+
+        </section>
+
+    </main>
+
+    <!--Footer med information och nyhetsbrev-->
+    <footer id="kontakt">
+
+        <!-- Information om företaget -->
+        <div class="footer-box">
+
+            <!-- Företagsnamn -->
+            <h2>SONÁ</h2>
+
+            <!-- Företagsbeskrivning -->
+            <p>Din destination för skönhet, välmående och inspiration</p>
+
+        </div>
+
+        <!-- Kundservice information -->
+
+        <div class="footer-box">
+
+            <h3>Kundservice</h3>
+
+            <p>Vanliga frågor</p>
+
+            <p>Frakt & leverans</p>
+
+            <p>Returer</p>
+
+        </div>
+
+        <!-- Enkel prenumeration -->
+        <div class="footer-box">
+
+            <!-- Prenumeration på nyhetsbrev -->
+            <h3>Nyhetsbrev</h3>
+
+            <!-- E-postadressfält -->
+            <input type="email" placeholder="Din e-postadress">
+
+            <!-- Prenumerationsknapp -->
+            <button>Prenumerera</button>
+
+        </div>
+
+        <!-- Knapp/Länk som scrollar tillbaka till toppen av sidan -->
+        <a class="top-button" href="#toppen">TILL TOPPEN</a>
+    </footer>
+
+</body>
+
+</html>

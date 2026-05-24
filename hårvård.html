@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+
+    <!-- Gör sidan responsiv för mobil, surfplatta och dator -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- Titel för hårvårdssidan -->
+    <title>Hårvård</title>
+
+    <!-- Länkar till html-sidan och externa CSS-fil -->
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Favicon som visas i hårvårdssidan -->
+    <link rel="icon" href="favicon/favicon-16x16.png">
+
+</head>
+
+<!-- ID används för "Till toppen som ligger i footern"-knappen -->
+
+<body id="toppen">
+
+    <!--Header med logotyp och navigationsmeny-->
+    <header>
+
+        <!-- Klickbar logotyp som tar dig tillbaka till startsidan -->
+        <a href="index.html" class="home">
+            <h1 class="home">SONÁ</h1>
+        </a>
+
+        <!-- Logotyptext -->
+        <p class="logo-text">Beauty märken för alla</p>
+
+        <!-- Navigationsmeny för hårvårdssidan och övriga sidor -->
+        <nav>
+            <a href="smink.html">Smink</a>
+            <a href="hudvård.html">Hudvård</a>
+            <a href="hårvård.html">Hårvård</a>
+            <a href="parfym.html">Parfym</a>
+            <a href="kontakt.html">Kontakt</a>
+        </nav>
+
+    </header>
+
+    <main>
+        <!--Introduktion till hårvårdssidan-->
+        <section class="intro">
+
+            <p>HÅRVÅRDS PRODUKTER</p>
+
+            <h2>Upptäck det bästa inom hårvård</h2>
+
+        </section>
+
+        <!-- Kategorier för hårvårdsprodukter -->
+        <section class="categories-smink">
+
+            <!-- Kort för stylingverktyg -->
+            <div class="card">
+
+                <img src="Bilder/verktyg1.jpg" alt="hårverktyg">
+
+                <h3>Stylingverktyg</h3>
+
+                <!-- Intern länk till produkttips -->
+                <a href="#tips">Se produkter</a>
+
+            </div>
+
+            <!-- Kort för hårvårdsprodukter -->
+            <div class="card">
+
+                <img src="Bilder/hårvård4.jpg" alt="hårvård">
+
+                <h3>Hårvård</h3>
+
+                <a href="#tips">Se produkter</a>
+
+            </div>
+
+            <!-- Kort för håraccessoarer -->
+            <div class="card">
+
+                <img src="Bilder/accesoar.avif" alt="accessoarer">
+
+                <h3>Accessoarer</h3>
+
+                <a href="#tips">Se produkter</a>
+
+            </div>
+
+        </section>
+
+        <!-- Bannersektion med utvald produkt -->
+        <section class="banner">
+
+            <!-- Produktbild -->
+            <img src="Bilder/verktyg2.jpg" alt="tymo beauty plattång">
+
+            <div>
+
+                <!-- Produktnamn -->
+                <h2>Tymo Beauty plattång</h2>
+
+                <!-- Produktbeskrivning -->
+                <p id="description">En plattång som kombinerar avancerad teknologi med elegant design för att ge dig
+                    <br>ett professionellt resultat varje gång
+
+                </p>
+
+                <!-- Knapp/länk till köp/varukorg -->
+                <a href="#tips">Lägg till i varukorgen</a>
+
+            </div>
+
+        </section>
+
+        <!-- Extra sektion för hårvårdsprodukter -->
+        <section class="extra-section">
+
+            <!-- Produktkort för hårvårdskit -->
+            <div class="extra-card">
+
+                <!-- Produktbild -->
+                <img src="bilder/hårvård10.avif" alt="hårvård">
+                <div>
+
+                    <!-- Produktnamn -->
+                    <h2>Lernberger Stafsing kit</h2>
+
+                    <!-- Produktbeskrivning -->
+                    <p>Hårvårdskit som ger håret lyster och fullhet</p>
+
+                    <!-- Knapp/länk till köp/varukorg -->
+                    <a href="#tips">Lägg till i varukorgen</a>
+
+                </div>
+
+            </div>
+
+            <!-- Produktkort för håraccessoarer -->
+            <div class="extra-card">
+
+                <!-- Produktbild -->
+                <img src="Bilder/hårklämmor.jpg" alt="accessoarer">
+
+                <div>
+                    <!-- Produktnamn -->
+                    <h2>Åhlens golden kit hårklämmor</h2>
+
+                    <!-- Produktbeskrivning -->
+                    <p>Hårklämmor kommer i ett kit som ger en elegant och modern look</p>
+
+                    <!-- Knapp/länk till köp/varukorg -->
+                    <a href="#tips">Lägg till i varukorgen</a>
+
+                </div>
+
+            </div>
+
+        </section>
+
+    </main>
+
+    <!--Footer med information och nyhetsbrev-->
+    <footer id="kontakt">
+
+        <!-- Information om företaget -->
+        <div class="footer-box">
+
+            <h2>SONÁ</h2>
+
+            <p>Din destination för skönhet, välmående och inspiration</p>
+
+        </div>
+
+        <!-- Kundservice information -->
+        <div class="footer-box">
+
+            <h3>Kundservice</h3>
+
+            <p>Vanliga frågor</p>
+
+            <p>Frakt & leverans</p>
+
+            <p>Returer</p>
+        </div>
+
+        <!-- Enkel prenumeration -->
+        <div class="footer-box">
+
+            <h3>Nyhetsbrev</h3>
+
+            <!-- Fält för användarens e-mail -->
+            <input type="email" placeholder="Din e-postadress">
+
+            <!-- Knapp för att prenumerera -->
+            <button>Prenumerera</button>
+        </div>
+
+        <!-- Knapp som scrollar tillbaka till toppen av sidan -->
+        <a class="top-button" href="#toppen">TILL TOPPEN</a>
+
+    </footer>
+
+</body>
+
+</html>
